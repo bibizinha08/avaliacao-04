@@ -1,4 +1,3 @@
-/* Configurações gerais */
 * {
     margin: 0;
     padding: 0;
@@ -27,7 +26,6 @@ a {
     text-decoration: none;
 }
 
-/* Cabeçalho */
 .cabecalho {
     width: 100%;
     min-height: 82px;
@@ -150,7 +148,6 @@ a {
     box-shadow: 15px 15px 0 #d5b28d;
 }
 
-/* Seções gerais */
 .secao {
     padding: 85px 7%;
 }
@@ -198,7 +195,6 @@ a {
     font-weight: 700;
 }
 
-/* Cardápio e cartões */
 .cardapio {
     background-color: #f5eee7;
 }
@@ -262,7 +258,6 @@ a {
     font-weight: 700;
 }
 
-/* Chamada para ação */
 .convite {
     padding: 55px 7%;
     display: flex;
@@ -292,7 +287,6 @@ a {
     background-color: #f0dfcd;
 }
 
-/* Formulário */
 .contato {
     background-color: #fffaf5;
 }
@@ -344,7 +338,6 @@ a {
     font-size: 0.8rem;
 }
 
-/* Rodapé */
 .rodape {
     padding: 35px 7%;
     text-align: center;
@@ -363,7 +356,6 @@ a {
     font-size: 0.85rem;
 }
 
-/* Tablet */
 @media (max-width: 1024px) {
     .hero h1 {
         font-size: 2.8rem;
@@ -386,7 +378,6 @@ a {
     }
 }
 
-/* Celulares e tablets menores */
 @media (max-width: 768px) {
     .cabecalho {
         min-height: 72px;
@@ -471,7 +462,6 @@ a {
     }
 }
 
-/* Celulares */
 @media (max-width: 480px) {
     .logo {
         font-size: 1.2rem;
