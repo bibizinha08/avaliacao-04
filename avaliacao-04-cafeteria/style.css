@@ -1,0 +1,522 @@
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #34251f;
+    background-color: #fffaf5;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    width: 100%;
+    min-height: 82px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #3b2922;
+    color: #fffaf5;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #fffaf5;
+    font-size: 1.45rem;
+    font-weight: 600;
+}
+
+.logo strong {
+    color: #d9ad78;
+}
+
+.logo-icone {
+    font-size: 1.7rem;
+}
+
+.navegacao ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.navegacao a {
+    color: #fffaf5;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navegacao a:hover {
+    color: #e5bd8b;
+}
+
+.menu-toggle,
+.menu-icone {
+    display: none;
+}
+
+/* Área principal */
+.hero {
+    min-height: 570px;
+    padding: 65px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background-color: #f2e5d8;
+}
+
+.hero-conteudo {
+    flex: 1;
+    max-width: 540px;
+}
+
+.destaque,
+.subtitulo {
+    color: #98633f;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    color: #3b2922;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 3.4rem;
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.hero-texto {
+    max-width: 480px;
+    color: #68564c;
+    margin-bottom: 28px;
+    font-size: 1.05rem;
+}
+
+.botao {
+    display: inline-block;
+    border: none;
+    border-radius: 5px;
+    padding: 13px 23px;
+    background-color: #8b593b;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.botao:hover {
+    background-color: #68402b;
+    transform: translateY(-2px);
+}
+
+.hero-imagem {
+    flex: 1;
+    max-width: 520px;
+}
+
+.hero-imagem img {
+    height: 390px;
+    border-radius: 12px;
+    box-shadow: 15px 15px 0 #d5b28d;
+}
+
+/* Seções gerais */
+.secao {
+    padding: 85px 7%;
+}
+
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+    background-color: #fffaf5;
+}
+
+.sobre-imagem {
+    flex: 1;
+}
+
+.sobre-imagem img {
+    height: 390px;
+    border-radius: 10px;
+}
+
+.sobre-conteudo {
+    flex: 1;
+    max-width: 540px;
+}
+
+.sobre h2,
+.titulo-secao h2,
+.convite h2 {
+    color: #3b2922;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.3rem;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.sobre-conteudo p:not(.subtitulo) {
+    color: #68564c;
+    margin-bottom: 14px;
+}
+
+.link-destaque {
+    display: inline-block;
+    margin-top: 10px;
+    color: #8b593b;
+    font-weight: 700;
+}
+
+/* Cardápio e cartões */
+.cardapio {
+    background-color: #f5eee7;
+}
+
+.titulo-secao {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.titulo-secao > p:last-child {
+    color: #766258;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.produto {
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(59, 41, 34, 0.08);
+    transition: transform 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-6px);
+}
+
+.produto img {
+    height: 230px;
+}
+
+.produto-info {
+    padding: 22px;
+}
+
+.produto h3 {
+    color: #3b2922;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+}
+
+.produto-info p {
+    min-height: 52px;
+    color: #766258;
+    font-size: 0.95rem;
+}
+
+.preco {
+    display: inline-block;
+    margin-top: 15px;
+    color: #8b593b;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Chamada para ação */
+.convite {
+    padding: 55px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background-color: #8b593b;
+}
+
+.convite .subtitulo {
+    color: #f0d7bb;
+}
+
+.convite h2 {
+    max-width: 650px;
+    color: #fffaf5;
+    margin-bottom: 0;
+}
+
+.botao-claro {
+    flex-shrink: 0;
+    background-color: #fffaf5;
+    color: #68402b;
+}
+
+.botao-claro:hover {
+    background-color: #f0dfcd;
+}
+
+/* Formulário */
+.contato {
+    background-color: #fffaf5;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formulario label {
+    color: #3b2922;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8c8b9;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #34251f;
+    font: inherit;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: 2px solid #b98760;
+    border-color: #8b593b;
+}
+
+.formulario textarea {
+    resize: vertical;
+}
+
+.formulario button {
+    align-self: flex-start;
+    margin-top: 12px;
+}
+
+.aviso-formulario {
+    max-width: 600px;
+    margin: 15px auto 0;
+    color: #88776d;
+    font-size: 0.8rem;
+}
+
+/* Rodapé */
+.rodape {
+    padding: 35px 7%;
+    text-align: center;
+    background-color: #3b2922;
+    color: #eadfd5;
+}
+
+.logo-rodape {
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+.copyright {
+    margin-top: 18px;
+    color: #cbb8a8;
+    font-size: 0.85rem;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .sobre {
+        gap: 35px;
+    }
+
+    .produtos {
+        gap: 18px;
+    }
+
+    .produto img {
+        height: 200px;
+    }
+}
+
+/* Celulares e tablets menores */
+@media (max-width: 768px) {
+    .cabecalho {
+        min-height: 72px;
+        padding: 12px 5%;
+    }
+
+    .menu-icone {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        padding: 8px;
+    }
+
+    .menu-icone span {
+        width: 27px;
+        height: 3px;
+        border-radius: 3px;
+        background-color: #fffaf5;
+    }
+
+    .navegacao {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 18px 5%;
+        background-color: #3b2922;
+    }
+
+    .navegacao ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .menu-toggle:checked ~ .navegacao {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero-imagem {
+        width: 100%;
+        max-width: none;
+    }
+
+    .hero-imagem img {
+        height: 320px;
+    }
+
+    .sobre {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 65px 6%;
+    }
+
+    .sobre-imagem img {
+        height: 320px;
+    }
+
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .convite {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .secao {
+        padding: 65px 6%;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .hero h1 {
+        font-size: 2.25rem;
+    }
+
+    .hero-texto {
+        font-size: 0.95rem;
+    }
+
+    .hero-imagem img {
+        height: 240px;
+        box-shadow: 8px 8px 0 #d5b28d;
+    }
+
+    .sobre h2,
+    .titulo-secao h2,
+    .convite h2 {
+        font-size: 1.85rem;
+    }
+
+    .sobre-imagem img {
+        height: 250px;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .produto img {
+        height: 230px;
+    }
+
+    .convite {
+        padding: 45px 6%;
+    }
+
+    .formulario button {
+        width: 100%;
+    }
+}
