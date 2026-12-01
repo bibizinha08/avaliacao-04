@@ -519,4 +519,26 @@ a {
     .formulario button {
         width: 100%;
     }
+
+    
+/* Ajuste dos botões do cardápio */
+.produto {
+    display: flex;
+    flex-direction: column;
+}
+
+.produto-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.produto-info .botao {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
 }
